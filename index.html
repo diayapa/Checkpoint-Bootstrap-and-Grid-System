@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Le Festin du Chef - Restaurant</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLMD/cdk+8jR1U9fLp/o28B8yXgM0B5Vz3S0l/f0fR/tF9o6E2B/l5B1Zg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        /* CSS personnalisé pour les images et la section héros */
+        .hero-section {
+            background: url(/images/poisson.2Fzj2VCuGT.jpeg) center center no-repeat;
+            background-size: cover;
+            height: 80vh; /* 80% de la hauteur de la fenêtre d'affichage */
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            position: relative;
+        }
+        
+        .hero-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0, 0, 0, 0.4);
+        }
+        .hero-content {
+            z-index: 10; 
+        }
+        .menu-item img {
+            height: 200px; /* Taille fixe pour les images de menu */
+            object-fit: cover; /* Assure que l'image couvre la zone sans déformation excessive */
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+            <div class="container">
+                <a class="navbar-brand fs-3 fw-bold" href="#accueil">Restaurant les Délices de Pacobo</a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="#accueil">Accueil</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#menu">Menu</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#a-propos">À Propos de nous</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#contact">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="accueil" class="hero-section">
+            <div class="hero-content">
+                <h1 class="display-1 fw-bold mb-4">La Meilleure Cuisine dans la sous-prefecture de Pacobo</h1>
+                <a href="#menu" class="btn btn-danger btn-lg text-uppercase fw-bold">Découvrez notre Menu</a>
+            </div>
+        </section>
+        
+        <hr class="my-5">
+
+        <section id="menu" class="container py-5">
+            <h2 class="text-center mb-5 display-4 fw-light">Notre Menu spécialité africaine</h2>
+
+            <div class="row g-4">
+                
+                <div class="col-lg-4 col-md-6 col-sm-12">
+                    <div class="card shadow menu-item">
+                        <img src="/images/tchep.jpeg" class="card-img-top" alt="Tchep au poisson">
+                        <div class="card-body">
+                            <h5 class="card-title d-flex justify-content-between">
+                                <span>Riz tchep au poisson</span>
+                                <span class="text-danger fw-bold">5000F</span>
+                            </h5>
+                            <p class="card-text text-muted">Riz tchep sénégalais avec du poisson assaisoné aux légumes.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 col-sm-12">
+                    <div class="card shadow menu-item">
+                        <img src="/images/attieke poisson braise.jpg" class="card-img-top" alt="Attieke poisson">
+                        <div class="card-body">
+                            <h5 class="card-title d-flex justify-content-between">
+                                <span>Attiéké poisson braisé</span>
+                                <span class="text-danger fw-bold">12000F</span>
+                            </h5>
+                            <p class="card-text text-muted">Poisson carpe tendre braisé, accompagné de attieké avec une sauce à la tomate.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 col-sm-12">
+                    <div class="card shadow menu-item">
+                        <img src="/images/garba.jpg" class="card-img-top" alt="garba">
+                        <div class="card-body">
+                            <h5 class="card-title d-flex justify-content-between">
+                                <span>garba ivoire</span>
+                                <span class="text-danger fw-bold">4000F</span>
+                            </h5>
+                            <p class="card-text text-muted">Plat ivoirien composé attiéké poisson thon et des légumes.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <hr class="my-5">
+
+        <section id="a-propos" class="container py-5">
+            <h2 class="text-center mb-5 display-4 fw-light">Notre Histoire</h2>
+
+            <div class="row align-items-center g-4">
+                
+                <div class="col-md-6">
+                    <img src="/images/interieur restau.jpg" class="img-fluid rounded shadow" alt="Intérieur du restaurant">
+                </div>
+
+                <div class="col-md-6">
+                    <h3>Une Passion Transmise</h3>
+                    <p class="lead">
+                        Bienvenue au Delices de Pacobo, où chaque plat raconte une histoire. Fondé il y a 10 ans par Kouadio Joseph notre restaurant s'est bâti une réputation d'excellence autour de la cuisine africaine.
+                    </p>
+                    <p>
+                        Nous sélectionnons rigoureusement nos ingrédients auprès de producteurs locaux, garantissant une fraîcheur et une qualité incomparables. Notre engagement est simple : vous offrir une expérience culinaire inoubliable, dans un cadre chaleureux et élégant. Venez découvrir l'harmonie parfaite entre tradition et innovation.
+                    </p>
+                    <a href="#contact" class="btn btn-outline-dark mt-3">Réserver une Table</a>
+                </div>
+            </div>
+        </section>
+
+        <hr class="my-5">
+
+        <section id="contact" class="container py-5">
+            <h2 class="text-center mb-5 display-4 fw-light">Contactez-nous</h2>
+
+            <div class="row justify-content-center">
+                <div class="col-lg-6 col-md-8">
+                    <form class="p-4 border rounded shadow-lg bg-light">
+                        
+                        <div class="mb-3">
+                            <label for="inputNom" class="form-label">Nom Complet</label>
+                            <input type="text" class="form-control" id="inputNom" required>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="inputEmail" class="form-label">Adresse Email</label>
+                            <input type="email" class="form-control" id="inputEmail" required>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="textareaMessage" class="form-label">Votre Message</label>
+                            <textarea class="form-control" id="textareaMessage" rows="4" required></textarea>
+                        </div>
+                        
+                        <div class="d-grid">
+                            <button type="submit" class="btn btn-danger btn-lg">Envoyer le Message</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-dark text-white py-4 mt-5">
+        <div class="container text-center">
+            <p class="mb-2">&copy; 2025 Restautant les Delices de Pacobo. Tous droits réservés.</p>
+            
+            <div class="mb-3">
+                <a href="#" class="text-white mx-2"><i class="fab fa-facebook-f fa-lg"></i></a>
+                <a href="#" class="text-white mx-2"><i class="fab fa-instagram fa-lg"></i></a>
+                <a href="#" class="text-white mx-2"><i class="fab fa-twitter fa-lg"></i></a>
+            </div>
+
+            <small class="d-block text-muted">
+                <a href="#" class="text-decoration-none text-muted mx-1">Politique de Confidentialité</a> | 
+                <a href="#" class="text-decoration-none text-muted mx-1">Conditions d'Utilisation</a>
+            </small>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+</body>
+</html>
